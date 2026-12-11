@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-10T13:24:44",
+  "last_updated": "2026-12-11T14:02:03",
   "total": 35,
-  "new_count": 1,
+  "new_count": 0,
   "announcements": [
     {
       "category": "省考",
@@ -13,7 +13,7 @@
       "exam_date": "",
       "url": "https://rsj.sh.gov.cn/ttpxw_17107/20261209/t0035_1445137.html",
       "id": "2eb723b618016945",
-      "is_new": true,
+      "is_new": false,
       "crawled_at": "2026-12-10T13:24:44"
     },
     {
