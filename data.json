@@ -1,8 +1,21 @@
 {
-  "last_updated": "2026-12-13T12:04:13",
-  "total": 35,
-  "new_count": 0,
+  "last_updated": "2026-12-14T12:51:09",
+  "total": 36,
+  "new_count": 1,
   "announcements": [
+    {
+      "category": "各省选调",
+      "source": "北京人社-选调生",
+      "title": "人事考试\n                                    计算机技术与软件专业技术资格（水平）考试、计算机应用能力考试...",
+      "publish_date": "2026-12-14",
+      "registration_start": "",
+      "registration_end": "",
+      "exam_date": "",
+      "url": "http://rsj.beijing.gov.cn/ywsite/bjpta/",
+      "id": "e9a7686a58bf8e7e",
+      "is_new": true,
+      "crawled_at": "2026-12-14T12:51:09"
+    },
     {
       "category": "省考",
       "source": "上海事业编",
