@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-14T12:51:09",
+  "last_updated": "2026-12-15T18:42:37",
   "total": 36,
-  "new_count": 1,
+  "new_count": 0,
   "announcements": [
     {
       "category": "各省选调",
@@ -13,7 +13,7 @@
       "exam_date": "",
       "url": "http://rsj.beijing.gov.cn/ywsite/bjpta/",
       "id": "e9a7686a58bf8e7e",
-      "is_new": true,
+      "is_new": false,
       "crawled_at": "2026-12-14T12:51:09"
     },
     {
